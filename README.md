@@ -3,7 +3,7 @@
 Sound-design tools for reshaping automation in Bitwig Studio. Make a time selection on an automation lane, then drag it taller, ramp it, or warp its timing. It works on its own and does not need Easy-Bake-Automations.
 
 **Built for:** Bitwig Studio 6.1.4 with BML dev.17. No other mods are needed.
-Companion mod: [Easy-Bake-Automations](https://github.com/YonBub/Easy-Bake-Automations)
+<!-- Companion mod: [Easy-Bake-Automations](https://github.com/YonBub/Easy-Bake-Automations) -->
 
 ## Install
 
